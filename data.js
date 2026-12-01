@@ -9,9 +9,9 @@ export const TRENDS_DATA = {
     { symbol: "SPX", name: "S&P 500", value: "7,344.73", change: "+2.25%", status: "positive", estimated: false },
     { symbol: "IXIC", name: "Nasdaq Composite", value: "24,479.21", change: "+3.79%", status: "positive", estimated: false },
     { symbol: "DJI", name: "Dow Jones", value: "50,823.73", change: "+1.28%", status: "positive", estimated: false },
-    { symbol: "FTSEMIB", name: "FTSE MIB", value: "49,294.36", change: "+1.93%", status: "positive", estimated: false },
-    { symbol: "GDAXI", name: "DAX 40", value: "25,373.68", change: "+0.63%", status: "positive", estimated: false },
-    { symbol: "N225", name: "Nikkei 225", value: "60,070.75", change: "+2.32%", status: "positive", estimated: false }
+    { symbol: "FTSEMIB", name: "FTSE MIB", value: "49,872.45", change: "+1.21%", status: "positive", estimated: false },
+    { symbol: "GDAXI", name: "DAX 40", value: "25,576.99", change: "+0.53%", status: "positive", estimated: false },
+    { symbol: "N225", name: "Nikkei 225", value: "60,355.85", change: "+0.47%", status: "positive", estimated: false }
   ],
 
   instruments: [
@@ -99,8 +99,8 @@ export const TRENDS_DATA = {
       description: "Monopolista mondiale dei macchinari per litografia a ultravioletti estremi (EUV), l'unico metodo in grado di stampare i chip più piccoli e avanzati al mondo.",
       solidRationale: "Monopolio tecnologico assoluto nel cuore dell'industria globale dei semiconduttori. Senza ASML, la crescita dell'AI e dei processori di ultima generazione è tecnicamente impossibile.",
       risks: "Elevate tensioni commerciali USA-Cina che limitano l'export in Cina (un mercato enorme) ed elevata ciclicità del CapEx dei produttori di chip.",
-      currentPrice: "1,222.00 EUR",
-      changePercent: "+2.00%",
+      currentPrice: "1,227.80 EUR",
+      changePercent: "+0.47%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -123,8 +123,8 @@ export const TRENDS_DATA = {
       description: "Conglomerato leader mondiale del lusso, detentore di oltre 75 marchi storici (Louis Vuitton, Christian Dior, Fendi, Bulgari, Moët & Chandon).",
       solidRationale: "Pricing power imbattibile dovuto all'eredità dei marchi, che consente di mantenere margini operativi stellari anche in scenari di forte inflazione o rallentamento economico.",
       risks: "Sensibilità alla riduzione del turismo di fascia alta e all'andamento della ricchezza della classe media emergente in Asia (soprattutto Cina).",
-      currentPrice: "395.75 EUR",
-      changePercent: "-1.30%",
+      currentPrice: "392.50 EUR",
+      changePercent: "-0.82%",
       status: "negative",
       estimated: false,
       historicalYields: [
@@ -219,8 +219,8 @@ export const TRENDS_DATA = {
       description: "ETF che replica l'indice FTSE All-World, investendo in oltre 3.600 società a grande e media capitalizzazione sia in mercati sviluppati che emergenti in tutto il mondo.",
       solidRationale: "La quintessenza dell'investimento passivo. Copre oltre il 90% della capitalizzazione azionaria mondiale in un unico strumento. Riduce al minimo il rischio specifico di singole nazioni o settori.",
       risks: "Sebbene sia globale, rimane esposto per oltre il 60% agli Stati Uniti. Risente dell'andamento macroeconomico globale complessivo.",
-      currentPrice: "167.84 EUR",
-      changePercent: "+2.68%",
+      currentPrice: "168.76 EUR",
+      changePercent: "+1.99%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -243,9 +243,9 @@ export const TRENDS_DATA = {
       description: "ETF tematico che replica le 30 principali aziende mondiali attive nelle infrastrutture idriche, trattamento dell'acqua, depurazione e distribuzione.",
       solidRationale: "Investimento in una risorsa di fondamentale importanza, caratterizzata da una scarsità strutturale legata al cambiamento climatico e all'urbanizzazione. Profilo difensivo-industriale solido.",
       risks: "Forte esposizione alla regolamentazione pubblica locale dei servizi di pubblica utilità (utilities) e alla ciclicità degli investimenti infrastrutturali.",
-      currentPrice: "76.06 EUR",
-      changePercent: "+0.30%",
-      status: "positive",
+      currentPrice: "76.01 EUR",
+      changePercent: "-0.07%",
+      status: "negative",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 5.8 },
@@ -365,8 +365,8 @@ export const TRENDS_DATA = {
       solidRationale: "Rappresenta l'ancora di stabilità per eccellenza in un portafoglio bilanciato classica (formula 60/40). Diversificazione totale del debito con rischio valutario annullato tramite l'hedging.",
       risks: "Sensibilità generalizzata all'aumento globale coordinato dei tassi di interesse e rendimenti reali negativi in presenza di alta inflazione.",
       currentPrice: "4.89 EUR",
-      changePercent: "-0.20%",
-      status: "negative",
+      changePercent: "+0.00%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 4.2 },
@@ -388,9 +388,9 @@ export const TRENDS_DATA = {
       description: "Materia prima metallica di riferimento. Da millenni rappresenta lo standard storico del valore tangibile ed è la riserva monetaria delle banche centrali di tutto il pianeta.",
       solidRationale: "Assenza di rischio di controparte. Protegge nei periodi di gravi tensioni sistemiche ed geopolitiche (stagflazione, conflitti armati, crisi bancarie).",
       risks: "Costi fisici di stoccaggio e assicurazione per i possessori di oro fisico; forte correlazione inversa con i rendimenti reali dei titoli di Stato statunitensi.",
-      currentPrice: "3,653.20 USD/oz",
-      changePercent: "-0.42%",
-      status: "negative",
+      currentPrice: "3,696.10 USD/oz",
+      changePercent: "+0.83%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 24.6 },
@@ -412,9 +412,9 @@ export const TRENDS_DATA = {
       description: "La prima e più grande criptovaluta decentralizzata basata su blockchain. Caratterizzata da una scarsità algoritmica programmata a 21 milioni di unità totali.",
       solidRationale: "Adozione istituzionale crescente (approvazione di ETF spot globali), proprietà tangibili di oro digitale (scarsità matematica, trasferibilità globale senza intermediari) e indipendenza dai sistemi bancari centrali.",
       risks: "Estrema volatilità dei prezzi, incertezze normative e regolatorie globali, e potenziale impatto ambientale dei consumi del protocollo Proof of Work.",
-      currentPrice: "58,779.00 USD",
-      changePercent: "-1.13%",
-      status: "negative",
+      currentPrice: "61,193.00 USD",
+      changePercent: "+2.66%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 302.8 },
