@@ -1,137 +1,137 @@
 {
-  "lastUpdate": "2026-12-01T11:52:38Z",
+  "lastUpdate": "2026-12-02T10:55:01Z",
   "btc": {
-    "currentPrice": "61,193.00 USD",
-    "changePercent": "+2.66%",
-    "status": "positive",
+    "currentPrice": "59,571.00 USD",
+    "changePercent": "-2.69%",
+    "status": "negative",
     "estimated": false
   },
   "indices": [
     {
       "symbol": "SPX",
       "name": "S&P 500",
-      "value": "7,344.73",
-      "change": "+2.25%",
+      "value": "7,404.20",
+      "change": "+1.46%",
       "status": "positive",
       "estimated": false
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
-      "value": "24,479.21",
-      "change": "+3.79%",
+      "value": "24,800.05",
+      "change": "+2.78%",
       "status": "positive",
       "estimated": false
     },
     {
       "symbol": "DJI",
       "name": "Dow Jones",
-      "value": "50,823.73",
-      "change": "+1.28%",
+      "value": "50,935.33",
+      "change": "+0.32%",
       "status": "positive",
       "estimated": false
     },
     {
       "symbol": "FTSEMIB",
       "name": "FTSE MIB",
-      "value": "49,872.45",
-      "change": "+1.21%",
+      "value": "50,045.29",
+      "change": "+1.52%",
       "status": "positive",
       "estimated": false
     },
     {
       "symbol": "GDAXI",
       "name": "DAX 40",
-      "value": "25,576.99",
-      "change": "+0.53%",
+      "value": "25,641.66",
+      "change": "+1.06%",
       "status": "positive",
       "estimated": false
     },
     {
       "symbol": "N225",
       "name": "Nikkei 225",
-      "value": "60,355.85",
-      "change": "+0.47%",
+      "value": "60,632.73",
+      "change": "+0.46%",
       "status": "positive",
       "estimated": false
     }
   ],
   "instruments": {
     "aapl": {
-      "currentPrice": "354.00 USD",
-      "changePercent": "-0.44%",
+      "currentPrice": "351.19 USD",
+      "changePercent": "-2.05%",
       "status": "negative",
       "estimated": false
     },
     "msft": {
-      "currentPrice": "487.20 USD",
-      "changePercent": "-0.56%",
+      "currentPrice": "475.46 USD",
+      "changePercent": "-3.53%",
       "status": "negative",
       "estimated": false
     },
     "nvda": {
-      "currentPrice": "152.55 USD",
-      "changePercent": "+2.18%",
+      "currentPrice": "156.67 USD",
+      "changePercent": "+4.11%",
       "status": "positive",
       "estimated": false
     },
     "asml": {
-      "currentPrice": "1,227.80 EUR",
-      "changePercent": "+0.47%",
-      "status": "positive",
-      "estimated": false
-    },
-    "lvmh": {
-      "currentPrice": "392.50 EUR",
-      "changePercent": "-0.82%",
+      "currentPrice": "1,207.20 EUR",
+      "changePercent": "-0.74%",
       "status": "negative",
       "estimated": false
     },
+    "lvmh": {
+      "currentPrice": "398.30 EUR",
+      "changePercent": "+0.08%",
+      "status": "positive",
+      "estimated": false
+    },
     "ko": {
-      "currentPrice": "95.94 USD",
-      "changePercent": "-1.69%",
+      "currentPrice": "93.98 USD",
+      "changePercent": "-3.51%",
       "status": "negative",
       "estimated": false
     },
     "spy": {
-      "currentPrice": "732.92 USD",
-      "changePercent": "+2.26%",
+      "currentPrice": "739.05 USD",
+      "changePercent": "+1.47%",
       "status": "positive",
       "estimated": false
     },
     "qqq": {
-      "currentPrice": "658.15 USD",
-      "changePercent": "+3.82%",
+      "currentPrice": "670.01 USD",
+      "changePercent": "+2.92%",
       "status": "positive",
       "estimated": false
     },
     "vwce": {
-      "currentPrice": "168.76 EUR",
-      "changePercent": "+1.99%",
+      "currentPrice": "169.20 EUR",
+      "changePercent": "+0.81%",
       "status": "positive",
       "estimated": false
     },
     "water": {
-      "currentPrice": "76.01 EUR",
-      "changePercent": "-0.07%",
+      "currentPrice": "76.65 EUR",
+      "changePercent": "-0.08%",
       "status": "negative",
       "estimated": false
     },
     "gld": {
-      "currentPrice": "332.15 USD",
-      "changePercent": "+1.44%",
-      "status": "positive",
+      "currentPrice": "330.62 USD",
+      "changePercent": "-1.13%",
+      "status": "negative",
       "estimated": false
     },
     "aggh": {
-      "currentPrice": "4.89 EUR",
-      "changePercent": "+0.00%",
-      "status": "positive",
+      "currentPrice": "4.87 EUR",
+      "changePercent": "-0.37%",
+      "status": "negative",
       "estimated": false
     },
     "gold": {
-      "currentPrice": "3,696.10 USD/oz",
-      "changePercent": "+0.83%",
+      "currentPrice": "3,655.10 USD/oz",
+      "changePercent": "+0.76%",
       "status": "positive",
       "estimated": false
     },
