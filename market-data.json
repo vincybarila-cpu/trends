@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2026-12-17T21:13:31Z",
+  "lastUpdate": "2026-12-18T00:37:25Z",
   "btc": {
-    "currentPrice": "46,026.00 USD",
-    "changePercent": "+5.12%",
+    "currentPrice": "45,316.00 USD",
+    "changePercent": "+2.01%",
     "status": "positive",
     "estimated": false
   },
@@ -50,8 +50,8 @@
     {
       "symbol": "N225",
       "name": "Nikkei 225",
-      "value": "59,765.96",
-      "change": "+2.99%",
+      "value": "60,615.36",
+      "change": "+1.42%",
       "status": "positive",
       "estimated": false
     }
@@ -88,14 +88,14 @@
       "estimated": false
     },
     "ko": {
-      "currentPrice": "92.81 USD",
-      "changePercent": "-0.56%",
+      "currentPrice": "92.79 USD",
+      "changePercent": "-0.58%",
       "status": "negative",
       "estimated": false
     },
     "spy": {
-      "currentPrice": "719.05 USD",
-      "changePercent": "+4.43%",
+      "currentPrice": "719.14 USD",
+      "changePercent": "+4.44%",
       "status": "positive",
       "estimated": false
     },
@@ -118,7 +118,7 @@
       "estimated": false
     },
     "gld": {
-      "currentPrice": "339.21 USD",
+      "currentPrice": "339.19 USD",
       "changePercent": "+0.02%",
       "status": "positive",
       "estimated": false
@@ -130,21 +130,21 @@
       "estimated": false
     },
     "gold": {
-      "currentPrice": "3,722.00 USD/oz",
-      "changePercent": "+2.29%",
+      "currentPrice": "3,706.30 USD/oz",
+      "changePercent": "+1.86%",
       "status": "positive",
       "estimated": false
     },
     "us10y": {
-      "currentPrice": "4.84% (Rendimento)",
-      "changePercent": "-0.02 pt",
-      "status": "negative",
+      "currentPrice": "4.90% (Rendimento)",
+      "changePercent": "+0.06 pt",
+      "status": "positive",
       "estimated": false
     },
     "us2y": {
-      "currentPrice": "4.67% (Rendimento)",
-      "changePercent": "-0.05 pt",
-      "status": "negative",
+      "currentPrice": "4.71% (Rendimento)",
+      "changePercent": "+0.04 pt",
+      "status": "positive",
       "estimated": false
     },
     "btp10y": {
