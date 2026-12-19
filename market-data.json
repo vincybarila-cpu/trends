@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2026-12-19T14:11:05Z",
+  "lastUpdate": "2026-12-19T18:25:49Z",
   "btc": {
-    "currentPrice": "47,226.00 USD",
-    "changePercent": "+7.35%",
+    "currentPrice": "46,678.00 USD",
+    "changePercent": "+1.75%",
     "status": "positive",
     "estimated": false
   },
@@ -136,13 +136,22 @@
       "estimated": false
     },
     "us10y": {
-      "estimated": true
+      "currentPrice": "4.99% (Rendimento)",
+      "changePercent": "+0.09 pt",
+      "status": "positive",
+      "estimated": false
     },
     "us2y": {
-      "estimated": true
+      "currentPrice": "4.81% (Rendimento)",
+      "changePercent": "+0.10 pt",
+      "status": "positive",
+      "estimated": false
     },
     "btp10y": {
-      "estimated": true
+      "currentPrice": "4.68% (Rendimento)",
+      "changePercent": "+0.32 pt",
+      "status": "positive",
+      "estimated": false
     }
   }
 }
