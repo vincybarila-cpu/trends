@@ -294,7 +294,7 @@ export const TRENDS_DATA = {
       currentPrice: "4.99% (Rendimento)",
       changePercent: "+0.09 pt",
       status: "positive",
-      estimated: false,
+      estimated: true,
       historicalYields: [
         { year: "2020", yield: 0.93 },
         { year: "2021", yield: 1.51 },
@@ -412,8 +412,8 @@ export const TRENDS_DATA = {
       description: "La prima e più grande criptovaluta decentralizzata basata su blockchain. Caratterizzata da una scarsità algoritmica programmata a 21 milioni di unità totali.",
       solidRationale: "Adozione istituzionale crescente (approvazione di ETF spot globali), proprietà tangibili di oro digitale (scarsità matematica, trasferibilità globale senza intermediari) e indipendenza dai sistemi bancari centrali.",
       risks: "Estrema volatilità dei prezzi, incertezze normative e regolatorie globali, e potenziale impatto ambientale dei consumi del protocollo Proof of Work.",
-      currentPrice: "47,258.00 USD",
-      changePercent: "+5.57%",
+      currentPrice: "47,226.00 USD",
+      changePercent: "+7.35%",
       status: "positive",
       estimated: false,
       historicalYields: [
