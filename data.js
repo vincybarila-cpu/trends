@@ -11,7 +11,7 @@ export const TRENDS_DATA = {
     { symbol: "DJI", name: "Dow Jones", value: "50,539.15", change: "+1.52%", status: "positive", estimated: false },
     { symbol: "FTSEMIB", name: "FTSE MIB", value: "51,192.94", change: "+1.70%", status: "positive", estimated: false },
     { symbol: "GDAXI", name: "DAX 40", value: "26,305.62", change: "+2.01%", status: "positive", estimated: false },
-    { symbol: "N225", name: "Nikkei 225", value: "60,316.32", change: "-0.49%", status: "negative", estimated: false }
+    { symbol: "N225", name: "Nikkei 225", value: "60,245.04", change: "-0.61%", status: "negative", estimated: false }
   ],
 
   instruments: [
@@ -412,8 +412,8 @@ export const TRENDS_DATA = {
       description: "La prima e più grande criptovaluta decentralizzata basata su blockchain. Caratterizzata da una scarsità algoritmica programmata a 21 milioni di unità totali.",
       solidRationale: "Adozione istituzionale crescente (approvazione di ETF spot globali), proprietà tangibili di oro digitale (scarsità matematica, trasferibilità globale senza intermediari) e indipendenza dai sistemi bancari centrali.",
       risks: "Estrema volatilità dei prezzi, incertezze normative e regolatorie globali, e potenziale impatto ambientale dei consumi del protocollo Proof of Work.",
-      currentPrice: "49,265.00 USD",
-      changePercent: "+4.60%",
+      currentPrice: "50,452.00 USD",
+      changePercent: "+4.52%",
       status: "positive",
       estimated: false,
       historicalYields: [
