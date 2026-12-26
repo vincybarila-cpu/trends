@@ -1,9 +1,9 @@
 {
-  "lastUpdate": "2026-12-26T03:00:24Z",
+  "lastUpdate": "2026-12-26T09:59:20Z",
   "btc": {
-    "currentPrice": "49,487.00 USD",
-    "changePercent": "+0.29%",
-    "status": "positive",
+    "currentPrice": "48,781.00 USD",
+    "changePercent": "-3.13%",
+    "status": "negative",
     "estimated": false
   },
   "indices": [
