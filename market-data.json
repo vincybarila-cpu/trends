@@ -1,9 +1,9 @@
 {
-  "lastUpdate": "2026-12-27T23:54:37Z",
+  "lastUpdate": "2026-12-28T06:33:52Z",
   "btc": {
-    "currentPrice": "49,271.00 USD",
-    "changePercent": "+0.03%",
-    "status": "positive",
+    "currentPrice": "48,366.00 USD",
+    "changePercent": "-1.80%",
+    "status": "negative",
     "estimated": false
   },
   "indices": [
@@ -50,8 +50,8 @@
     {
       "symbol": "N225",
       "name": "Nikkei 225",
-      "value": "60,245.04",
-      "change": "-0.61%",
+      "value": "60,006.69",
+      "change": "-0.40%",
       "status": "negative",
       "estimated": false
     }
@@ -130,9 +130,9 @@
       "estimated": false
     },
     "gold": {
-      "currentPrice": "3,641.60 USD/oz",
-      "changePercent": "+0.64%",
-      "status": "positive",
+      "currentPrice": "3,620.10 USD/oz",
+      "changePercent": "-0.73%",
+      "status": "negative",
       "estimated": false
     },
     "us10y": {
