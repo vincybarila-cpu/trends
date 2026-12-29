@@ -6,12 +6,12 @@
 
 export const TRENDS_DATA = {
   indices: [
-    { symbol: "SPX", name: "S&P 500", value: "7,405.09", change: "+0.36%", status: "positive", estimated: false },
-    { symbol: "IXIC", name: "Nasdaq Composite", value: "25,003.56", change: "-0.10%", status: "negative", estimated: false },
-    { symbol: "DJI", name: "Dow Jones", value: "50,514.98", change: "+0.82%", status: "positive", estimated: false },
+    { symbol: "SPX", name: "S&P 500", value: "7,418.97", change: "+0.55%", status: "positive", estimated: false },
+    { symbol: "IXIC", name: "Nasdaq Composite", value: "25,090.63", change: "+0.25%", status: "positive", estimated: false },
+    { symbol: "DJI", name: "Dow Jones", value: "50,481.92", change: "+0.75%", status: "positive", estimated: false },
     { symbol: "FTSEMIB", name: "FTSE MIB", value: "51,396.54", change: "+1.50%", status: "positive", estimated: false },
     { symbol: "GDAXI", name: "DAX 40", value: "26,454.58", change: "+1.98%", status: "positive", estimated: false },
-    { symbol: "N225", name: "Nikkei 225", value: "59,947.27", change: "-0.49%", status: "negative", estimated: false }
+    { symbol: "N225", name: "Nikkei 225", value: "60,385.36", change: "+0.73%", status: "positive", estimated: false }
   ],
 
   instruments: [
@@ -27,8 +27,8 @@ export const TRENDS_DATA = {
       description: "Leader globale nella tecnologia di consumo, con un ecosistema hardware-software estremamente fidelizzato e margini operativi elevati.",
       solidRationale: "Generazione di cassa (Free Cash Flow) straordinaria, brand premium con forte potere di determinazione dei prezzi (pricing power) e continuo sviluppo dei servizi ad abbonamento ad alto margine.",
       risks: "Dipendenza dalle catene di approvvigionamento asiatiche, rallentamento delle vendite in Cina e scrutinio antitrust globale.",
-      currentPrice: "344.79 USD",
-      changePercent: "+0.69%",
+      currentPrice: "343.76 USD",
+      changePercent: "+0.39%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -51,8 +51,8 @@ export const TRENDS_DATA = {
       description: "Gigante tecnologico diversificato attivo nei sistemi operativi, software per la produttività aziendale, cloud computing (Azure) e intelligenza artificiale.",
       solidRationale: "Monopolio di fatto nel software aziendale (Office), infrastruttura cloud in fortissima crescita e leadership strategica nell'intelligenza artificiale grazie alla partnership con OpenAI.",
       risks: "Valutazioni di mercato storicamente elevate, forte concorrenza nel cloud da parte di AWS e Google, e requisiti crescenti di spesa in conto capitale (CapEx) per i data center.",
-      currentPrice: "465.16 USD",
-      changePercent: "+1.08%",
+      currentPrice: "463.73 USD",
+      changePercent: "+0.76%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -75,9 +75,9 @@ export const TRENDS_DATA = {
       description: "Pioniere e leader indiscusso delle GPU (Graphics Processing Units) e dell'architettura hardware/software CUDA, essenziali per il deep learning e l'intelligenza artificiale generativa.",
       solidRationale: "Monopolio tecnologico (oltre l'80% di quota di mercato nei chip per AI), barriera d'ingresso insormontabile grazie all'ecosistema software CUDA e domanda globale di elaborazione dati senza precedenti.",
       risks: "Ciclicità intrinseca del settore dei semiconduttori, rischi geopolitici legati a Taiwan (TSMC produce i chip fisici) e valutazioni di mercato estremamente volatili.",
-      currentPrice: "140.03 USD",
-      changePercent: "-0.55%",
-      status: "negative",
+      currentPrice: "141.85 USD",
+      changePercent: "+0.74%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 121.9 },
@@ -147,8 +147,8 @@ export const TRENDS_DATA = {
       description: "Gigante globale delle bevande analcoliche, con una delle reti di distribuzione fisica più capillari del pianeta e un brand riconosciuto universalmente.",
       solidRationale: "Titolo difensivo per eccellenza. Dividendi costanti aumentati per oltre 60 anni consecutivi (Dividend King). Domanda anelastica indipendentemente dalla congiuntura economica.",
       risks: "Cambiamento delle abitudini dei consumatori verso opzioni più salutari e impatto di imposte specifiche sulle bevande zuccherate.",
-      currentPrice: "95.22 USD",
-      changePercent: "+1.74%",
+      currentPrice: "94.86 USD",
+      changePercent: "+1.36%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -171,8 +171,8 @@ export const TRENDS_DATA = {
       description: "L'ETF più grande e liquido al mondo, che replica passivamente la performance dell'indice S&P 500, coprendo le 500 principali società statunitensi a grande capitalizzazione.",
       solidRationale: "Diversificazione immediata su 500 tra le migliori aziende del mondo. Costi di gestione estremamente contenuti (Expense Ratio: 0.09%) e liquidità imbattibile.",
       risks: "Esposizione totale all'economia e al mercato azionario statunitense, forte concentrazione attuale sui titoli tecnologici (i cosiddetti Magnifici Sette).",
-      currentPrice: "737.36 USD",
-      changePercent: "+0.40%",
+      currentPrice: "738.58 USD",
+      changePercent: "+0.56%",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -195,9 +195,9 @@ export const TRENDS_DATA = {
       description: "ETF che replica l'indice Nasdaq-100, focalizzato sulle 100 più grandi società non finanziarie quotate al Nasdaq, con forte prevalenza di tecnologia, servizi di comunicazione e beni voluttuari.",
       solidRationale: "Ideale per esporsi ai motori dell'innovazione globale (Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla) in un unico strumento altamente liquido.",
       risks: "Elevata volatilità e sensibilità ai tassi di interesse; sovraesposizione settoriale alla tecnologia che può soffrire in periodi di alta inflazione.",
-      currentPrice: "675.70 USD",
-      changePercent: "-0.23%",
-      status: "negative",
+      currentPrice: "678.67 USD",
+      changePercent: "+0.21%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 48.6 },
@@ -267,8 +267,8 @@ export const TRENDS_DATA = {
       description: "ETF con replica fisica dell'oro monetario, depositato in caveau protetti. Ogni quota simula la detenzione di circa un decimo di oncia d'oro.",
       solidRationale: "Strumento di protezione patrimoniale ideale contro l'inflazione sistemica, la svalutazione monetaria e l'incertezza geopolitica globale.",
       risks: "Non distribuisce dividendi o interessi (costo opportunità elevato in contesti di tassi reali positivi) e fluttua in base al dollaro USA.",
-      currentPrice: "328.68 USD",
-      changePercent: "-0.79%",
+      currentPrice: "329.02 USD",
+      changePercent: "-0.69%",
       status: "negative",
       estimated: false,
       historicalYields: [
@@ -291,8 +291,8 @@ export const TRENDS_DATA = {
       description: "Titolo di debito emesso dal governo degli Stati Uniti con scadenza a 10 anni. Rappresenta il benchmark dei tassi d'interesse mondiali e l'asset privo di rischio (risk-free) per eccellenza.",
       solidRationale: "Garanzia totale di solvibilità (il governo USA ha la capacità teoricamente illimitata di stampare dollari). Offre un flusso di cassa certo (cedole semestrali).",
       risks: "Rischio tasso (se i tassi d'interesse salgono, il prezzo dell'obbligazione scende sul mercato secondario) e rischio di erosione del potere d'acquisto da inflazione elevata.",
-      currentPrice: "5.02% (Rendimento)",
-      changePercent: "+0.00 pt",
+      currentPrice: "5.04% (Rendimento)",
+      changePercent: "+0.01 pt",
       status: "positive",
       estimated: false,
       historicalYields: [
@@ -388,9 +388,9 @@ export const TRENDS_DATA = {
       description: "Materia prima metallica di riferimento. Da millenni rappresenta lo standard storico del valore tangibile ed è la riserva monetaria delle banche centrali di tutto il pianeta.",
       solidRationale: "Assenza di rischio di controparte. Protegge nei periodi di gravi tensioni sistemiche ed geopolitiche (stagflazione, conflitti armati, crisi bancarie).",
       risks: "Costi fisici di stoccaggio e assicurazione per i possessori di oro fisico; forte correlazione inversa con i rendimenti reali dei titoli di Stato statunitensi.",
-      currentPrice: "3,600.80 USD/oz",
-      changePercent: "-1.26%",
-      status: "negative",
+      currentPrice: "3,624.50 USD/oz",
+      changePercent: "+0.59%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 24.6 },
@@ -412,9 +412,9 @@ export const TRENDS_DATA = {
       description: "La prima e più grande criptovaluta decentralizzata basata su blockchain. Caratterizzata da una scarsità algoritmica programmata a 21 milioni di unità totali.",
       solidRationale: "Adozione istituzionale crescente (approvazione di ETF spot globali), proprietà tangibili di oro digitale (scarsità matematica, trasferibilità globale senza intermediari) e indipendenza dai sistemi bancari centrali.",
       risks: "Estrema volatilità dei prezzi, incertezze normative e regolatorie globali, e potenziale impatto ambientale dei consumi del protocollo Proof of Work.",
-      currentPrice: "48,588.00 USD",
-      changePercent: "-2.74%",
-      status: "negative",
+      currentPrice: "49,024.00 USD",
+      changePercent: "+0.56%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 302.8 },
