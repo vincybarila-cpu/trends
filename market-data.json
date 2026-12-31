@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2026-12-30T23:54:08Z",
+  "lastUpdate": "2026-12-31T02:42:32Z",
   "btc": {
-    "currentPrice": "49,945.00 USD",
-    "changePercent": "+4.00%",
+    "currentPrice": "50,887.00 USD",
+    "changePercent": "+5.97%",
     "status": "positive",
     "estimated": false
   },
@@ -130,8 +130,8 @@
       "estimated": false
     },
     "gold": {
-      "currentPrice": "3,534.50 USD/oz",
-      "changePercent": "-0.83%",
+      "currentPrice": "3,541.70 USD/oz",
+      "changePercent": "-0.63%",
       "status": "negative",
       "estimated": false
     },
