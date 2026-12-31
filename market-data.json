@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2026-12-31T02:42:32Z",
+  "lastUpdate": "2026-12-31T10:56:12Z",
   "btc": {
-    "currentPrice": "50,887.00 USD",
-    "changePercent": "+5.97%",
+    "currentPrice": "50,858.00 USD",
+    "changePercent": "+4.28%",
     "status": "positive",
     "estimated": false
   },
@@ -76,14 +76,14 @@
       "estimated": false
     },
     "asml": {
-      "currentPrice": "1,294.60 EUR",
-      "changePercent": "-0.20%",
+      "currentPrice": "1,291.60 EUR",
+      "changePercent": "-0.23%",
       "status": "negative",
       "estimated": false
     },
     "lvmh": {
-      "currentPrice": "370.75 EUR",
-      "changePercent": "-0.42%",
+      "currentPrice": "364.75 EUR",
+      "changePercent": "-1.62%",
       "status": "negative",
       "estimated": false
     },
@@ -112,8 +112,8 @@
       "estimated": false
     },
     "water": {
-      "currentPrice": "75.19 EUR",
-      "changePercent": "-0.30%",
+      "currentPrice": "74.80 EUR",
+      "changePercent": "-0.52%",
       "status": "negative",
       "estimated": false
     },
@@ -130,9 +130,9 @@
       "estimated": false
     },
     "gold": {
-      "currentPrice": "3,541.70 USD/oz",
-      "changePercent": "-0.63%",
-      "status": "negative",
+      "currentPrice": "3,574.90 USD/oz",
+      "changePercent": "+1.17%",
+      "status": "positive",
       "estimated": false
     },
     "us10y": {
