@@ -8,7 +8,7 @@ export const TRENDS_DATA = {
   indices: [
     { symbol: "SPX", name: "S&P 500", value: "7,265.61", change: "-1.73%", status: "negative", estimated: false },
     { symbol: "IXIC", name: "Nasdaq Composite", value: "24,493.17", change: "-1.78%", status: "negative", estimated: false },
-    { symbol: "DJI", name: "Dow Jones", value: "49,520.80", change: "-1.85%", status: "negative", estimated: false },
+    { symbol: "DJI", name: "Dow Jones", value: "49,520.78", change: "-1.85%", status: "negative", estimated: false },
     { symbol: "FTSEMIB", name: "FTSE MIB", value: "51,683.41", change: "+0.56%", status: "positive", estimated: false },
     { symbol: "GDAXI", name: "DAX 40", value: "26,585.06", change: "+0.49%", status: "positive", estimated: false },
     { symbol: "N225", name: "Nikkei 225", value: "61,060.46", change: "+0.50%", status: "positive", estimated: false }
@@ -412,9 +412,9 @@ export const TRENDS_DATA = {
       description: "La prima e più grande criptovaluta decentralizzata basata su blockchain. Caratterizzata da una scarsità algoritmica programmata a 21 milioni di unità totali.",
       solidRationale: "Adozione istituzionale crescente (approvazione di ETF spot globali), proprietà tangibili di oro digitale (scarsità matematica, trasferibilità globale senza intermediari) e indipendenza dai sistemi bancari centrali.",
       risks: "Estrema volatilità dei prezzi, incertezze normative e regolatorie globali, e potenziale impatto ambientale dei consumi del protocollo Proof of Work.",
-      currentPrice: "49,375.00 USD",
-      changePercent: "-3.20%",
-      status: "negative",
+      currentPrice: "49,286.00 USD",
+      changePercent: "+0.23%",
+      status: "positive",
       estimated: false,
       historicalYields: [
         { year: "2020", yield: 302.8 },
