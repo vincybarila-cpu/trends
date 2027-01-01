@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2027-01-01T00:35:34Z",
+  "lastUpdate": "2027-01-01T08:20:07Z",
   "btc": {
-    "currentPrice": "49,404.00 USD",
-    "changePercent": "-2.76%",
+    "currentPrice": "49,375.00 USD",
+    "changePercent": "-3.20%",
     "status": "negative",
     "estimated": false
   },
@@ -26,7 +26,7 @@
     {
       "symbol": "DJI",
       "name": "Dow Jones",
-      "value": "49,520.78",
+      "value": "49,520.80",
       "change": "-1.85%",
       "status": "negative",
       "estimated": false
